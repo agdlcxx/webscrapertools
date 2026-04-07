@@ -1,5 +1,5 @@
-site_name: StrongLifts
-site_root: stronglifts.com
+site_name: ''
+site_root: ''
 
 output:
   format: markdown
